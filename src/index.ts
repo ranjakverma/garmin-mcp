@@ -21,6 +21,7 @@ function getProvider(origin: string): OAuthProvider<Env> {
       tokenEndpoint: "/token",
       clientRegistrationEndpoint: "/register",
       accessTokenTTL: 60 * 60,
+      refreshTokenTTL: 365 * 24 * 60 * 60,
       resourceMetadata: {
         resource: `${origin}/mcp`,
         authorization_servers: [origin],
